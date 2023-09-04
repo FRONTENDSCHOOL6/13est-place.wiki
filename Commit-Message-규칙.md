@@ -7,7 +7,6 @@
 # Commit message Type
 
 - **bug** : 버그 및 에러에 관한 커밋 메시지
-- **style** : CSS 코드 작성에 관한 커밋 메시지 <br />
 - **delete** : 파일 삭제에 관한 커밋 메시지<br />
 - **discuss** : 논의 사항에 관한 커밋 메시지
 - **docs** : 문서화에 관련된 커밋 메시지
