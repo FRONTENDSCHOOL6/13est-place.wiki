@@ -16,7 +16,6 @@
 - **question** : 팀원 간의 질문에 관련된 커밋 메시지
 - **refactor** : 코드 고도화에 관련된 커밋 메시지
 - **setting** : 세팅 관련된 커밋 메시지
-- **core** : 코어개발 외의 폴더(예시: .gitignore / data.json) 및 파일 수정 시 관련된 커밋 메시지
 
 # Commit message Rule
 
