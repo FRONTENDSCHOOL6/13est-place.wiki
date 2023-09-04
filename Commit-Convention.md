@@ -19,7 +19,7 @@
 # Commit message Rule
 
 - 메세지 타입은 영어로, 내용은 한글로 작성<br>
-    ex) modify : ㅇㅇ 기능 코드 수정<br>
+    ex) modify : ㅇㅇ 기능 코드 수정(#issueNumber)<br>
 - 팀원들이 이해하기 쉽게 직관적으로 작성할 것
 - 커밋 메세지는 3줄 이내로 작성할 것
 - 남겨야할 메세지가 길 경우에는 Git Issue 사용
