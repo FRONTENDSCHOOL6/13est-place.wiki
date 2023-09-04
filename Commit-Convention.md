@@ -1,7 +1,7 @@
 # Commit message 구조 💻
 
 ```bash
-키워드 : 내용(#issueNumber)
+타입 : 내용(#issueNumber)
 
 ```
 # Commit message Type
