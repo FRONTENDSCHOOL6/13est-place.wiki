@@ -5,7 +5,7 @@
 
 # Naming Convention
 1. 컴포넌트 파일의 이름은 **파스칼 케이스(PascalCase)** 로 한다.
-2. 이미지 파일의 이름은 `**케밥 케이스(kebab-case)**`로 한다.
+2. 이미지 파일의 이름은 `케밥 케이스(kebab-case)`로 한다.
 3. 그 외 파일과 속성, 변수, 함수 등의 이름은 **카멜 케이스(camelCase)** 로 한다.
 
 # JavaScript Convention
