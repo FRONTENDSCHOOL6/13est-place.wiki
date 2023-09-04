@@ -51,13 +51,13 @@
 8. 서버와 통신을 해야하는 경우에는 async & await 을 사용합니다.
 9. 함수 내 매개변수의 개수가 4개 이상일 경우 객체를 생성하여 구조 분리 할당합니다.
 10. 컴포넌트를 export 할 때, 하단에서 `export default Component` 하는 방식을 사용합니다.
-```jsx
-function Component() {
-  return (...);
-}
-
-**export default Component;**
-```
+    ```jsx
+    function Component() {
+      return (...);
+    }
+    
+    **export default Component;**
+    ```
 
 ## Comment Convention
 1. 한줄 주석은 // 로, 그 이상은 /** */로 주석을 작성합니다.
