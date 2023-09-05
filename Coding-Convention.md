@@ -23,12 +23,17 @@
 3. 함수 이름은 **[동사+명사]** 형태로 정의합니다.
     ```jsx
     // example
-  
-    hasNotLoginUserData()
-    getUserData()
-    setUserDate()
-    hasNumber()
+    // 함수가 Boolean 유형의 값을 출력할 때 is~ 로 정의합니다.
     isNumber()
+    // 배열 혹은 객체 내에서 값의 유무를 판별하여 Boolean 유형으로 값을 출력할 때 has~ 로 정의합니다.
+    hasNumber()
+    hasNotLoginUserData()
+    // 데이터 값을 호출하는 함수는 get~ 으로 정의합니다.
+    getUserData()
+    // 데이터 값을 설정하거나 변경하는 함수는 set~ 으로 정의합니다.
+    setUserDate()
+    // 이벤트 핸들러 함수는 handle~ 로 정의합니다.
+    handleEvent()
     ```
 4. 함수는 하나의 단일 행동만 지정, 여러 개의 동작을 하나의 함수에 담지 않습니다.
 5. 재사용이 가능한 코드는 라이브러리로 분리합니다.
