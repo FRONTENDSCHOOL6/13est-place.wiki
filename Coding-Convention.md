@@ -60,7 +60,7 @@
       return (...);
     }
     
-    **export default Component;**
+    export default Component;
     ```
 
 ## Comment Convention
