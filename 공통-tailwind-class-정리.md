@@ -1,4 +1,4 @@
-## 합의됨
+### 합의됨
 primary: "#68B0AB",
 secondary: "#2F6690",
 
