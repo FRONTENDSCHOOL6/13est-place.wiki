@@ -13,6 +13,7 @@
 - **feat** : 새로운 기능 추가에 관련된 커밋 메시지
 - **modify** : 파일, 폴더, 코드 수정 시 커밋 메시지
 - **refactor** : 코드 고도화에 관련된 커밋 메시지
+- **comment** : 주석 추가
 - **setting** : 세팅 관련된 커밋 메시지
 
 # Commit message Rule
