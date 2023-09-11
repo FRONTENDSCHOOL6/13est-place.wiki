@@ -10,6 +10,7 @@
 ## Naming Convention
 1. 폴더 네이밍은 소문자로 설정합니다.<br>
   ex) `src/lib`, `src/layout`, ...
+  단, 컴포넌트 폴더 내에서는 파스칼케이스로 한다.
 2. 컴포넌트 파일의 이름은 **파스칼 케이스(PascalCase)** 로 설정합니다.<br>
   ex) `Home`, `NavList`, `DataFetch`, ...
 3. 이미지 파일의 이름은 **케밥 케이스(kebab-case)** 로 설정합니다.<br>
